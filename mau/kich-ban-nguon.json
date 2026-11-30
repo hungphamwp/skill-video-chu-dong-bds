@@ -1,0 +1,623 @@
+{
+ "giong": "giong",
+ "nghi": 0.12,
+ "nhac": {
+  "file": "sfx/music-v3.mp3",
+  "vol": 0.1
+ },
+ "canh": [
+  {
+   "tu_cau": 1,
+   "nguon": "B",
+   "tu": 0,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "tam": [
+    0.45,
+    0.3
+   ],
+   "lat": false
+  },
+  {
+   "tu_cau": 3,
+   "nguon": "A",
+   "tu": 0.5,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "tam": [
+    0.5,
+    0.3
+   ],
+   "lat": false
+  },
+  {
+   "tu_cau": 4,
+   "nguon": "B",
+   "tu": 7.5,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "tam": [
+    0.45,
+    0.3
+   ],
+   "lat": false
+  },
+  {
+   "tu_cau": 5,
+   "nguon": "A",
+   "tu": 3.5,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "tam": [
+    0.5,
+    0.35
+   ],
+   "lat": false
+  },
+  {
+   "tu_cau": 7,
+   "nguon": "B",
+   "tu": 10,
+   "lat": true,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "tam": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "tu_cau": 8,
+   "nguon": "A",
+   "tu": 9,
+   "zoom": [
+    1.12,
+    1.02
+   ],
+   "tam": [
+    0.5,
+    0.35
+   ],
+   "lat": false
+  },
+  {
+   "tu_cau": 9,
+   "nguon": "B",
+   "tu": 0,
+   "lat": true,
+   "zoom": [
+    1.05,
+    1.15
+   ],
+   "tam": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "tu_cau": 10,
+   "nguon": "A",
+   "tu": 13,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "tam": [
+    0.5,
+    0.3
+   ],
+   "lat": false
+  },
+  {
+   "tu_cau": 11,
+   "nguon": "B",
+   "tu": 5.5,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "tam": [
+    0.45,
+    0.3
+   ],
+   "lat": false
+  },
+  {
+   "tu_cau": 11,
+   "tu_chu": "người tư vấn",
+   "nguon": "A",
+   "tu": 17.5,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "tam": [
+    0.5,
+    0.3
+   ],
+   "lat": false
+  }
+ ],
+ "cau": [
+  {
+   "loi": "Khi bạn tìm mua một căn nhà, bất kỳ sale nào cũng có thể gửi cho bạn một bảng giá.",
+   "chu": [
+    {
+     "kieu": "tieuDe",
+     "tu": "@dau",
+     "den": "@cau+1",
+     "nho": "Khi bạn",
+     "to": "TÌM MUA",
+     "viet": "1 căn nhà",
+     "mau": "cam",
+     "phong": "anton",
+     "vao": "roi",
+     "co": 205
+    },
+    {
+     "kieu": "phuDe",
+     "tu": "bất kỳ",
+     "den": "cũng",
+     "chinh": "Bất kỳ"
+    },
+    {
+     "kieu": "phuDe",
+     "tu": "cũng",
+     "den": "bảng giá",
+     "chinh": "Cũng có thể",
+     "som": 0.25
+    },
+    {
+     "kieu": "phuDe",
+     "tu": "bảng giá",
+     "den": "@het",
+     "chinh": "Bảng giá",
+     "co": 70
+    },
+    {
+     "kieu": "anh",
+     "tu": "bảng giá",
+     "den": "@het",
+     "anh": "bangGia",
+     "x": 410,
+     "y": 1115,
+     "co": 0.42
+    }
+   ]
+  },
+  {
+   "loi": "Hoặc có thể cho bạn xem mặt bằng, phân tích vị trí, giới thiệu tiện ích.",
+   "chu": [
+    {
+     "kieu": "tieuDe",
+     "tu": "@dau",
+     "den": "phân tích",
+     "nho": "Hoặc có thể",
+     "to": "CHO BẠN",
+     "viet": "Xem",
+     "mau": "tim",
+     "phong": "mont",
+     "vao": "phong",
+     "co": 165
+    },
+    {
+     "kieu": "phuDe",
+     "tu": "mặt bằng",
+     "den": "phân tích",
+     "chinh": "Mặt bằng",
+     "co": 70
+    },
+    {
+     "kieu": "anh",
+     "tu": "mặt bằng",
+     "den": "phân tích",
+     "anh": "matBang",
+     "x": 410,
+     "y": 1115,
+     "co": 0.42,
+     "nghieng": 3
+    },
+    {
+     "kieu": "phuDe",
+     "tu": "phân tích",
+     "den": "giới thiệu",
+     "chinh": "Phân tích \"VỊ TRÍ\"",
+     "co": 58
+    },
+    {
+     "kieu": "icon",
+     "tu": "vị trí",
+     "den": "@het",
+     "icon": "viTri",
+     "nhan": "Vị trí",
+     "x": 270,
+     "y": 960,
+     "co": 100
+    },
+    {
+     "kieu": "phuDe",
+     "tu": "giới thiệu",
+     "den": "@het",
+     "chinh": "Tiện ích",
+     "co": 64
+    },
+    {
+     "kieu": "icon",
+     "tu": "tiện ích",
+     "den": "@het",
+     "icon": "nha",
+     "x": 810,
+     "y": 960,
+     "co": 100
+    }
+   ]
+  },
+  {
+   "loi": "Rồi nói với bạn rằng, căn này đẹp, căn kia tiềm năng.",
+   "chu": [
+    {
+     "kieu": "phuDe",
+     "tu": "rồi",
+     "den": "nói",
+     "chinh": "Rồi"
+    },
+    {
+     "kieu": "phuDe",
+     "tu": "nói",
+     "den": "căn này",
+     "chinh": "Nói với bạn rằng"
+    },
+    {
+     "kieu": "phuDe",
+     "tu": "căn này",
+     "den": "căn kia",
+     "chinh": "Căn này đẹp"
+    },
+    {
+     "kieu": "phuDe",
+     "tu": "căn kia",
+     "den": "@het",
+     "chinh": "Căn kia tiềm năng"
+    },
+    {
+     "kieu": "icon",
+     "tu": "căn này",
+     "den": "@het",
+     "icon": "nha",
+     "x": 170,
+     "y": 880,
+     "co": 100
+    }
+   ]
+  },
+  {
+   "loi": "Những thông tin ấy, bạn hoàn toàn có thể tự tìm hiểu.",
+   "chu": [
+    {
+     "kieu": "tieuDe",
+     "tu": "@dau",
+     "den": "@het",
+     "nho": "Những",
+     "to": "Thông Tin",
+     "viet": "Ấy",
+     "mau": "vang",
+     "phong": "baloo",
+     "vao": "roi",
+     "co": 165
+    },
+    {
+     "kieu": "timKiem",
+     "tu": "hoàn toàn",
+     "den": "@het",
+     "goi": "Tự tìm hiểu",
+     "chu": "Dự án The Riverside",
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "loi": "Cùng một dự án, cùng một diện tích năm mươi mét vuông.",
+   "chu": [
+    {
+     "kieu": "phuDe",
+     "tu": "@dau",
+     "den": "@het",
+     "chinh": "Cùng một",
+     "phu": [
+      {
+       "tu": "dự án",
+       "chu": "Dự án"
+      },
+      {
+       "tu": "diện tích",
+       "chu": "Diện tích"
+      },
+      {
+       "tu": "năm mươi",
+       "chu": "50m²"
+      }
+     ],
+     "co": 64
+    }
+   ]
+  },
+  {
+   "loi": "Có căn hơn năm tỷ, có căn lại gần tám tỷ.",
+   "chu": [
+    {
+     "kieu": "soTien",
+     "tu": "@dau",
+     "den": "có căn#2",
+     "nho": "Có căn",
+     "so": 5000000000,
+     "viet": "Hơn"
+    },
+    {
+     "kieu": "soTien",
+     "tu": "có căn#2",
+     "den": "@het",
+     "nho": "Có căn",
+     "so": 8000000000,
+     "viet": "Gần"
+    }
+   ]
+  },
+  {
+   "loi": "Vậy điều gì khiến bạn bỏ ra thêm một tỷ, hay thậm chí là hai tỷ, để sở hữu một căn cùng diện tích?",
+   "chu": [
+    {
+     "kieu": "tieuDe",
+     "tu": "@dau",
+     "den": "để",
+     "nho": "Vậy điều gì",
+     "to": "Khiến bạn",
+     "mau": "vang",
+     "phong": "baloo",
+     "vao": "roi",
+     "co": 180
+    },
+    {
+     "kieu": "phuDe",
+     "tu": "bỏ ra",
+     "den": "để",
+     "chinh": "Bỏ ra",
+     "phu": [
+      {
+       "tu": "thêm",
+       "chu": "Thêm 1 tỷ"
+      },
+      {
+       "tu": "thậm chí",
+       "chu": "Thậm chí 2 tỷ"
+      }
+     ],
+     "co": 72
+    },
+    {
+     "kieu": "phuDe",
+     "tu": "để",
+     "den": "@het",
+     "chinh": "Để sở hữu một căn",
+     "phu": [
+      {
+       "tu": "cùng diện tích",
+       "chu": "Cùng diện tích"
+      }
+     ]
+    },
+    {
+     "kieu": "loe",
+     "tu": "cùng diện tích",
+     "den": 0.6,
+     "them": 0.4
+    }
+   ]
+  },
+  {
+   "loi": "Là vị trí, là khả năng khai thác, hay đơn giản là căn có mức giá cao hơn?",
+   "chu": [
+    {
+     "kieu": "danhSach",
+     "tu": "@dau",
+     "den": "@het",
+     "to": "Là",
+     "mau": "tim",
+     "muc": [
+      {
+       "tu": "vị trí",
+       "chu": "Vị trí"
+      },
+      {
+       "tu": "khả năng",
+       "chu": "Khả năng khai thác"
+      },
+      {
+       "tu": "hay đơn giản",
+       "chu": "Hay đơn giản"
+      },
+      {
+       "tu": "mức giá",
+       "chu": "Có mức giá cao hơn"
+      }
+     ],
+     "y": 1190,
+     "co": 130,
+     "x": 150
+    }
+   ]
+  },
+  {
+   "loi": "Và quan trọng hơn, phần tiền chênh lệch ấy có mang lại giá trị tương xứng với nhu cầu thực sự của bạn hay không?",
+   "chu": [
+    {
+     "kieu": "tieuDe",
+     "tu": "@dau",
+     "den": "@het",
+     "nho": "Và",
+     "to": "QUAN TRỌNG",
+     "viet": "Hơn",
+     "mau": "tim",
+     "phong": "mont",
+     "vao": "phong",
+     "co": 108,
+     "x": 500
+    },
+    {
+     "kieu": "phuDe",
+     "tu": "phần tiền",
+     "den": "@het",
+     "chinh": "Phần tiền",
+     "phu": [
+      {
+       "tu": "chênh lệch",
+       "chu": "Chênh lệch ấy"
+      },
+      {
+       "tu": "có mang lại",
+       "chu": "Có mang lại"
+      },
+      {
+       "tu": "giá trị",
+       "chu": "Giá trị tương xứng"
+      },
+      {
+       "tu": "với nhu cầu",
+       "chu": "Với nhu cầu"
+      },
+      {
+       "tu": "của bạn",
+       "chu": "Của bạn"
+      }
+     ],
+     "co": 76
+    }
+   ]
+  },
+  {
+   "loi": "Đó là lý do khi tư vấn, tôi luôn muốn khách hàng hiểu rõ từng lựa chọn trước khi quyết định.",
+   "chu": [
+    {
+     "kieu": "logo",
+     "tu": "khi tư vấn",
+     "den": "@het",
+     "ten": "THE RIVERSIDE",
+     "phu": "DỰ ÁN",
+     "y": 20,
+     "co": 0.5,
+     "lop": "truoc"
+    },
+    {
+     "kieu": "tieuDe",
+     "lop": "truoc",
+     "tu": "@dau",
+     "den": "@het",
+     "nho": "Đó là",
+     "to": "Lý do",
+     "viet": "Khi tư vấn",
+     "mau": "vang",
+     "phong": "montNghieng",
+     "vao": "luot",
+     "co": 180,
+     "y": 1150
+    },
+    {
+     "kieu": "phuDe",
+     "tu": "tôi luôn",
+     "den": "hiểu rõ",
+     "chinh": "Tôi luôn muốn",
+     "y": 1420,
+     "co": 50
+    },
+    {
+     "kieu": "phuDe",
+     "tu": "hiểu rõ",
+     "den": "trước khi",
+     "chinh": "Hiểu rõ",
+     "y": 1420,
+     "co": 50
+    },
+    {
+     "kieu": "phuDe",
+     "tu": "trước khi",
+     "den": "@het",
+     "chinh": "Trước khi quyết định",
+     "y": 1420,
+     "co": 50
+    }
+   ]
+  },
+  {
+   "loi": "Bởi với một tài sản lớn, người tư vấn phải đưa ra được nhiều hơn là bảng giá, mà còn phải giúp bạn hiểu mình đang bỏ tiền cho điều gì.",
+   "chu": [
+    {
+     "kieu": "tieuDe",
+     "tu": "@dau",
+     "den": "người tư vấn",
+     "nho": "Bởi với 1",
+     "nhoViet": true,
+     "to": "TÀI SẢN LỚN",
+     "mau": "vangChanh",
+     "phong": "anton",
+     "vao": "luot",
+     "icon": "chiaKhoa",
+     "co": 175,
+     "x": 490
+    },
+    {
+     "kieu": "phuDe",
+     "tu": "người tư vấn",
+     "den": "giúp bạn",
+     "chinh": "Người tư vấn",
+     "mauChinh": "vang",
+     "phu": [
+      {
+       "tu": "phải đưa ra",
+       "chu": "Phải đưa ra được"
+      },
+      {
+       "tu": "nhiều hơn",
+       "chu": "Nhiều hơn"
+      },
+      {
+       "tu": "là bảng giá",
+       "chu": "Là bảng giá"
+      },
+      {
+       "tu": "mà còn",
+       "chu": "Mà còn phải"
+      }
+     ],
+     "co": 72
+    },
+    {
+     "kieu": "phuDe",
+     "tu": "giúp bạn",
+     "den": "@het",
+     "chinh": "Giúp bạn hiểu",
+     "phu": [
+      {
+       "tu": "mình đang",
+       "chu": "Mình đang bỏ tiền"
+      },
+      {
+       "tu": "cho điều gì",
+       "chu": "Cho điều gì?"
+      }
+     ],
+     "co": 72,
+     "them": 0.6
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+node_modules
+out
+public/canh
+*.mov
+tmp
+scripts/tach-nguoi
+swarm-demo/node_modules

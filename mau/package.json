@@ -1,0 +1,21 @@
+{
+  "name": "video-chu-dong-bds",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Video out/video.mp4 --codec h264 --crf 18 --audio-bitrate 192k --concurrency 3"
+  },
+  "dependencies": {
+    "remotion": "4.0.530",
+    "@remotion/cli": "4.0.530",
+    "@remotion/bundler": "4.0.530",
+    "@remotion/renderer": "4.0.530",
+    "@remotion/media-utils": "4.0.530",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "typescript": "5.5.4",
+    "@types/react": "19.2.0"
+  }
+}

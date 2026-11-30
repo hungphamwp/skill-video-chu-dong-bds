@@ -1,0 +1,762 @@
+{
+ "dai": 42.56,
+ "giong": [
+  {
+   "file": "giong/c01.wav",
+   "luc": 0.15
+  },
+  {
+   "file": "giong/c02.wav",
+   "luc": 4.054
+  },
+  {
+   "file": "giong/c03.wav",
+   "luc": 7.481
+  },
+  {
+   "file": "giong/c04.wav",
+   "luc": 10.206
+  },
+  {
+   "file": "giong/c05.wav",
+   "luc": 12.822
+  },
+  {
+   "file": "giong/c06.wav",
+   "luc": 15.24
+  },
+  {
+   "file": "giong/c07.wav",
+   "luc": 17.7
+  },
+  {
+   "file": "giong/c08.wav",
+   "luc": 22.446
+  },
+  {
+   "file": "giong/c09.wav",
+   "luc": 26.02
+  },
+  {
+   "file": "giong/c10.wav",
+   "luc": 31.391
+  },
+  {
+   "file": "giong/c11.wav",
+   "luc": 35.628
+  }
+ ],
+ "nhac": {
+  "file": "sfx/music-v3.mp3",
+  "vol": 0.1
+ },
+ "canh": [
+  {
+   "nguon": "B",
+   "tu": 0,
+   "luc": 0,
+   "dai": 7.381,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "tam": [
+    0.45,
+    0.3
+   ],
+   "lat": false
+  },
+  {
+   "nguon": "A",
+   "tu": 0.5,
+   "luc": 7.381,
+   "dai": 2.725,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "tam": [
+    0.5,
+    0.3
+   ],
+   "lat": false
+  },
+  {
+   "nguon": "B",
+   "tu": 7.5,
+   "luc": 10.106,
+   "dai": 2.616,
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "tam": [
+    0.45,
+    0.3
+   ],
+   "lat": false
+  },
+  {
+   "nguon": "A",
+   "tu": 3.5,
+   "luc": 12.722,
+   "dai": 4.879,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "tam": [
+    0.5,
+    0.35
+   ],
+   "lat": false
+  },
+  {
+   "nguon": "B",
+   "tu": 10,
+   "luc": 17.6,
+   "dai": 4.745,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "tam": [
+    0.5,
+    0.3
+   ],
+   "lat": true
+  },
+  {
+   "nguon": "A",
+   "tu": 9,
+   "luc": 22.346,
+   "dai": 3.574,
+   "zoom": [
+    1.12,
+    1.02
+   ],
+   "tam": [
+    0.5,
+    0.35
+   ],
+   "lat": false
+  },
+  {
+   "nguon": "B",
+   "tu": 0,
+   "luc": 25.92,
+   "dai": 5.371,
+   "zoom": [
+    1.05,
+    1.15
+   ],
+   "tam": [
+    0.5,
+    0.3
+   ],
+   "lat": true
+  },
+  {
+   "nguon": "A",
+   "tu": 13,
+   "luc": 31.291,
+   "dai": 4.237,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "tam": [
+    0.5,
+    0.3
+   ],
+   "lat": false
+  },
+  {
+   "nguon": "B",
+   "tu": 5.5,
+   "luc": 35.528,
+   "dai": 1.16,
+   "zoom": [
+    1.1,
+    1.0
+   ],
+   "tam": [
+    0.45,
+    0.3
+   ],
+   "lat": false
+  },
+  {
+   "nguon": "A",
+   "tu": 17.128,
+   "luc": 36.688,
+   "dai": 5.872,
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "tam": [
+    0.5,
+    0.3
+   ],
+   "lat": false
+  }
+ ],
+ "chu": [
+  {
+   "kieu": "tieuDe",
+   "nho": "Khi bạn",
+   "to": "TÌM MUA",
+   "viet": "1 căn nhà",
+   "mau": "cam",
+   "phong": "anton",
+   "vao": "roi",
+   "co": 205,
+   "luc": 0.07,
+   "het": 4.014,
+   "y": 110
+  },
+  {
+   "kieu": "phuDe",
+   "chinh": "Bất kỳ",
+   "luc": 1.47,
+   "het": 2.16
+  },
+  {
+   "kieu": "phuDe",
+   "chinh": "Cũng có thể",
+   "luc": 2.12,
+   "het": 3.39
+  },
+  {
+   "kieu": "phuDe",
+   "chinh": "Bảng giá",
+   "co": 70,
+   "luc": 3.35,
+   "het": 4.084
+  },
+  {
+   "kieu": "anh",
+   "anh": "bangGia",
+   "x": 410,
+   "y": 1115,
+   "co": 0.42,
+   "luc": 3.35,
+   "het": 4.084
+  },
+  {
+   "kieu": "tieuDe",
+   "nho": "Hoặc có thể",
+   "to": "CHO BẠN",
+   "viet": "Xem",
+   "mau": "tim",
+   "phong": "mont",
+   "vao": "phong",
+   "co": 165,
+   "luc": 3.974,
+   "het": 5.864,
+   "y": 133
+  },
+  {
+   "kieu": "phuDe",
+   "chinh": "Mặt bằng",
+   "co": 70,
+   "luc": 4.834,
+   "het": 5.674
+  },
+  {
+   "kieu": "anh",
+   "anh": "matBang",
+   "x": 410,
+   "y": 1115,
+   "co": 0.42,
+   "nghieng": 3,
+   "luc": 4.834,
+   "het": 5.864
+  },
+  {
+   "kieu": "phuDe",
+   "chinh": "Phân tích \"VỊ TRÍ\"",
+   "co": 58,
+   "luc": 5.634,
+   "het": 6.634
+  },
+  {
+   "kieu": "icon",
+   "icon": "viTri",
+   "nhan": "Vị trí",
+   "x": 270,
+   "y": 960,
+   "co": 100,
+   "luc": 5.934,
+   "het": 7.511
+  },
+  {
+   "kieu": "phuDe",
+   "chinh": "Tiện ích",
+   "co": 64,
+   "luc": 6.594,
+   "het": 7.441
+  },
+  {
+   "kieu": "icon",
+   "icon": "nha",
+   "x": 810,
+   "y": 960,
+   "co": 100,
+   "luc": 6.914,
+   "het": 7.511
+  },
+  {
+   "kieu": "phuDe",
+   "chinh": "Rồi",
+   "luc": 7.401,
+   "het": 7.561
+  },
+  {
+   "kieu": "phuDe",
+   "chinh": "Nói với bạn rằng",
+   "luc": 7.521,
+   "het": 8.501
+  },
+  {
+   "kieu": "phuDe",
+   "chinh": "Căn này đẹp",
+   "luc": 8.461,
+   "het": 9.241
+  },
+  {
+   "kieu": "phuDe",
+   "chinh": "Căn kia tiềm năng",
+   "luc": 9.201,
+   "het": 10.236
+  },
+  {
+   "kieu": "icon",
+   "icon": "nha",
+   "x": 170,
+   "y": 880,
+   "co": 100,
+   "luc": 8.461,
+   "het": 10.236
+  },
+  {
+   "kieu": "tieuDe",
+   "nho": "Những",
+   "to": "Thông Tin",
+   "viet": "Ấy",
+   "mau": "vang",
+   "phong": "baloo",
+   "vao": "roi",
+   "co": 165,
+   "luc": 10.126,
+   "het": 12.852,
+   "y": 165
+  },
+  {
+   "kieu": "timKiem",
+   "goi": "Tự tìm hiểu",
+   "chu": "Dự án The Riverside",
+   "y": 1150,
+   "luc": 11.246,
+   "het": 12.782
+  },
+  {
+   "kieu": "phuDe",
+   "chinh": "Cùng một",
+   "phu": [
+    {
+     "luc": 13.011709,
+     "chu": "Dự án"
+    },
+    {
+     "luc": 13.951709,
+     "chu": "Diện tích"
+    },
+    {
+     "luc": 14.271709,
+     "chu": "50m²"
+    }
+   ],
+   "co": 64,
+   "luc": 12.742,
+   "het": 15.2
+  },
+  {
+   "kieu": "soTien",
+   "nho": "Có căn",
+   "so": 5000000000,
+   "viet": "Hơn",
+   "luc": 15.16,
+   "het": 16.24
+  },
+  {
+   "kieu": "soTien",
+   "nho": "Có căn",
+   "so": 8000000000,
+   "viet": "Gần",
+   "luc": 16.2,
+   "het": 17.73
+  },
+  {
+   "kieu": "tieuDe",
+   "nho": "Vậy điều gì",
+   "to": "Khiến bạn",
+   "mau": "vang",
+   "phong": "baloo",
+   "vao": "roi",
+   "co": 180,
+   "luc": 17.62,
+   "het": 21.09,
+   "y": 190
+  },
+  {
+   "kieu": "phuDe",
+   "chinh": "Bỏ ra",
+   "phu": [
+    {
+     "luc": 18.850417,
+     "chu": "Thêm 1 tỷ"
+    },
+    {
+     "luc": 19.850417,
+     "chu": "Thậm chí 2 tỷ"
+    }
+   ],
+   "co": 72,
+   "luc": 18.48,
+   "het": 20.9
+  },
+  {
+   "kieu": "phuDe",
+   "chinh": "Để sở hữu một căn",
+   "phu": [
+    {
+     "luc": 21.790417,
+     "chu": "Cùng diện tích"
+    }
+   ],
+   "luc": 20.86,
+   "het": 22.476
+  },
+  {
+   "kieu": "loe",
+   "luc": 21.76,
+   "het": 22.76
+  },
+  {
+   "kieu": "danhSach",
+   "to": "Là",
+   "mau": "tim",
+   "muc": [
+    {
+     "luc": 22.495584000000004,
+     "chu": "Vị trí"
+    },
+    {
+     "luc": 22.995584000000004,
+     "chu": "Khả năng khai thác"
+    },
+    {
+     "luc": 23.875584000000003,
+     "chu": "Hay đơn giản"
+    },
+    {
+     "luc": 24.935584000000002,
+     "chu": "Có mức giá cao hơn"
+    }
+   ],
+   "y": 1190,
+   "co": 130,
+   "x": 150,
+   "luc": 22.366,
+   "het": 26.05
+  },
+  {
+   "kieu": "tieuDe",
+   "nho": "Và",
+   "to": "QUAN TRỌNG",
+   "viet": "Hơn",
+   "mau": "tim",
+   "phong": "mont",
+   "vao": "phong",
+   "co": 108,
+   "x": 500,
+   "luc": 25.94,
+   "het": 31.421,
+   "y": 174
+  },
+  {
+   "kieu": "phuDe",
+   "chinh": "Phần tiền",
+   "phu": [
+    {
+     "luc": 27.629834000000002,
+     "chu": "Chênh lệch ấy"
+    },
+    {
+     "luc": 28.189834,
+     "chu": "Có mang lại"
+    },
+    {
+     "luc": 28.689834,
+     "chu": "Giá trị tương xứng"
+    },
+    {
+     "luc": 29.609834000000003,
+     "chu": "Với nhu cầu"
+    },
+    {
+     "luc": 30.549834,
+     "chu": "Của bạn"
+    }
+   ],
+   "co": 76,
+   "luc": 26.9,
+   "het": 31.421
+  },
+  {
+   "kieu": "logo",
+   "ten": "THE RIVERSIDE",
+   "phu": "DỰ ÁN",
+   "y": 20,
+   "co": 0.5,
+   "lop": "truoc",
+   "luc": 31.911,
+   "het": 35.658
+  },
+  {
+   "kieu": "tieuDe",
+   "lop": "truoc",
+   "nho": "Đó là",
+   "to": "Lý do",
+   "viet": "Khi tư vấn",
+   "mau": "vang",
+   "phong": "montNghieng",
+   "vao": "luot",
+   "co": 180,
+   "y": 1150,
+   "luc": 31.311,
+   "het": 35.658
+  },
+  {
+   "kieu": "phuDe",
+   "chinh": "Tôi luôn muốn",
+   "y": 1420,
+   "co": 50,
+   "luc": 32.731,
+   "het": 33.851
+  },
+  {
+   "kieu": "phuDe",
+   "chinh": "Hiểu rõ",
+   "y": 1420,
+   "co": 50,
+   "luc": 33.811,
+   "het": 34.851
+  },
+  {
+   "kieu": "phuDe",
+   "chinh": "Trước khi quyết định",
+   "y": 1420,
+   "co": 50,
+   "luc": 34.811,
+   "het": 35.658
+  },
+  {
+   "kieu": "tieuDe",
+   "nho": "Bởi với 1",
+   "nhoViet": true,
+   "to": "TÀI SẢN LỚN",
+   "mau": "vangChanh",
+   "phong": "anton",
+   "vao": "luot",
+   "icon": "chiaKhoa",
+   "co": 175,
+   "x": 490,
+   "luc": 35.548,
+   "het": 36.938,
+   "y": 146
+  },
+  {
+   "kieu": "phuDe",
+   "chinh": "Người tư vấn",
+   "mauChinh": "vang",
+   "phu": [
+    {
+     "luc": 37.33812600000001,
+     "chu": "Phải đưa ra được"
+    },
+    {
+     "luc": 37.97812600000001,
+     "chu": "Nhiều hơn"
+    },
+    {
+     "luc": 38.458126000000014,
+     "chu": "Là bảng giá"
+    },
+    {
+     "luc": 39.278126000000015,
+     "chu": "Mà còn phải"
+    }
+   ],
+   "co": 72,
+   "luc": 36.708,
+   "het": 39.888
+  },
+  {
+   "kieu": "phuDe",
+   "chinh": "Giúp bạn hiểu",
+   "phu": [
+    {
+     "luc": 40.37812600000001,
+     "chu": "Mình đang bỏ tiền"
+    },
+    {
+     "luc": 41.25812600000001,
+     "chu": "Cho điều gì?"
+    }
+   ],
+   "co": 72,
+   "luc": 39.848,
+   "het": 42.44
+  }
+ ],
+ "sfx": [
+  {
+   "file": "sfx/whoosh.mp3",
+   "luc": 0.04,
+   "vol": 0.35
+  },
+  {
+   "file": "sfx/swoosh-up.mp3",
+   "luc": 3.32,
+   "vol": 0.35
+  },
+  {
+   "file": "sfx/whoosh.mp3",
+   "luc": 3.944,
+   "vol": 0.35
+  },
+  {
+   "file": "sfx/swoosh-up.mp3",
+   "luc": 4.804,
+   "vol": 0.35
+  },
+  {
+   "file": "sfx/pop.mp3",
+   "luc": 5.904,
+   "vol": 0.35
+  },
+  {
+   "file": "sfx/pop.mp3",
+   "luc": 6.884,
+   "vol": 0.35
+  },
+  {
+   "file": "sfx/pop.mp3",
+   "luc": 8.431,
+   "vol": 0.35
+  },
+  {
+   "file": "sfx/whoosh.mp3",
+   "luc": 10.096,
+   "vol": 0.35
+  },
+  {
+   "file": "sfx/typing.mp3",
+   "luc": 11.216,
+   "vol": 0.35
+  },
+  {
+   "file": "sfx/ding.mp3",
+   "luc": 15.13,
+   "vol": 0.35
+  },
+  {
+   "file": "sfx/ding.mp3",
+   "luc": 16.17,
+   "vol": 0.35
+  },
+  {
+   "file": "sfx/whoosh.mp3",
+   "luc": 17.59,
+   "vol": 0.35
+  },
+  {
+   "file": "sfx/impact.mp3",
+   "luc": 21.73,
+   "vol": 0.35
+  },
+  {
+   "file": "sfx/pop.mp3",
+   "luc": 22.336,
+   "vol": 0.35
+  },
+  {
+   "file": "sfx/whoosh.mp3",
+   "luc": 25.91,
+   "vol": 0.35
+  },
+  {
+   "file": "sfx/riser.mp3",
+   "luc": 31.881,
+   "vol": 0.35
+  },
+  {
+   "file": "sfx/whoosh.mp3",
+   "luc": 31.281,
+   "vol": 0.35
+  },
+  {
+   "file": "sfx/whoosh.mp3",
+   "luc": 35.518,
+   "vol": 0.35
+  },
+  {
+   "file": "sfx/swipe.mp3",
+   "luc": 7.331,
+   "vol": 0.4
+  },
+  {
+   "file": "sfx/swipe.mp3",
+   "luc": 10.056,
+   "vol": 0.4
+  },
+  {
+   "file": "sfx/swipe.mp3",
+   "luc": 12.672,
+   "vol": 0.4
+  },
+  {
+   "file": "sfx/swipe.mp3",
+   "luc": 17.55,
+   "vol": 0.4
+  },
+  {
+   "file": "sfx/swipe.mp3",
+   "luc": 22.296,
+   "vol": 0.4
+  },
+  {
+   "file": "sfx/swipe.mp3",
+   "luc": 25.87,
+   "vol": 0.4
+  },
+  {
+   "file": "sfx/swipe.mp3",
+   "luc": 31.241,
+   "vol": 0.4
+  },
+  {
+   "file": "sfx/swipe.mp3",
+   "luc": 35.478,
+   "vol": 0.4
+  },
+  {
+   "file": "sfx/swipe.mp3",
+   "luc": 36.638,
+   "vol": 0.4
+  }
+ ]
+}
